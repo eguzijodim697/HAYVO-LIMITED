@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Confirmed — HAYVO LIMITED</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">HAYV<span>O</span><span class="logo-tag">Cosmetic Skincare · Wholesale &amp; Private Label</span></a>
+    <nav class="main-nav" data-main-nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" data-cart-open aria-label="Open basket">
+        Basket <span class="cart-count" data-cart-count style="display:none;">0</span>
+      </button>
+      <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="cart-overlay" data-cart-overlay></div>
+<aside class="cart-drawer" data-cart-drawer>
+  <div class="cart-header">
+    <h3>Your basket</h3>
+    <button class="cart-close" data-cart-close aria-label="Close basket">&times;</button>
+  </div>
+  <div class="cart-items" data-cart-items></div>
+  <div class="cart-footer">
+    <div class="cart-subtotal"><span>Subtotal</span><span data-cart-subtotal>£0.00</span></div>
+    <button class="btn btn-primary btn-block" data-checkout-btn>Checkout securely</button>
+    <div class="cart-error" data-cart-error></div>
+    <div class="cart-note">Shipping &amp; taxes calculated at checkout. All items paid in one secure transaction.</div>
+  </div>
+</aside>
+
+<main>
+  <section class="status-page">
+    <div class="status-inner">
+      <div class="status-icon success">✓</div>
+      <h1>Thank you — your order is confirmed</h1>
+      <p>Your payment was successful and a confirmation has been sent to your email. Your order will be picked and dispatched from our Wirral facility shortly.</p>
+      <a href="products.html" class="btn btn-primary">Continue shopping</a>
+      <div class="order-ref" id="session-ref"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom" style="border-top:none;padding-top:0;">
+      <span>© <span data-year></span> HAYVO LIMITED. All rights reserved.</span>
+      <span class="batch-mark">3 Dorchester Close, Wirral, CH49 7QB, UK</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+  // Clear the basket once we land on the success page, and show a reference.
+  localStorage.removeItem('hayvo_cart_v1');
+  const params = new URLSearchParams(window.location.search);
+  const sessionId = params.get('session_id');
+  if (sessionId) {
+    document.getElementById('session-ref').textContent = 'Reference: ' + sessionId;
+  }
+</script>
+</body>
+</html>

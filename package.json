@@ -1,0 +1,12 @@
+{
+  "name": "hayvo-limited",
+  "version": "1.0.0",
+  "description": "HAYVO LIMITED — cosmetic skincare wholesale, retail & private label ecommerce site",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "stripe": "^16.9.0"
+  }
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — HAYVO LIMITED</title>
+<meta name="description" content="Get in touch with HAYVO LIMITED about retail orders, wholesale accounts or private label manufacturing.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="logo">HAYV<span>O</span><span class="logo-tag">Cosmetic Skincare · Wholesale &amp; Private Label</span></a>
+    <nav class="main-nav" data-main-nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" data-cart-open aria-label="Open basket">
+        Basket <span class="cart-count" data-cart-count style="display:none;">0</span>
+      </button>
+      <button class="nav-toggle" data-nav-toggle aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="cart-overlay" data-cart-overlay></div>
+<aside class="cart-drawer" data-cart-drawer>
+  <div class="cart-header">
+    <h3>Your basket</h3>
+    <button class="cart-close" data-cart-close aria-label="Close basket">&times;</button>
+  </div>
+  <div class="cart-items" data-cart-items></div>
+  <div class="cart-footer">
+    <div class="cart-subtotal"><span>Subtotal</span><span data-cart-subtotal>£0.00</span></div>
+    <button class="btn btn-primary btn-block" data-checkout-btn>Checkout securely</button>
+    <div class="cart-error" data-cart-error></div>
+    <div class="cart-note">Shipping &amp; taxes calculated at checkout. All items paid in one secure transaction.</div>
+  </div>
+</aside>
+
+<main>
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Get in touch</span>
+        <h2>Retail, wholesale or private label — let's talk</h2>
+        <p>Whether you're placing a personal order, opening a trade account, or exploring a private label line, our team replies within one business day.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-line">
+            <span class="contact-line-label">Email</span>
+            <span class="contact-line-value"><a href="mailto:info@hayvolimited.shop">info@hayvolimited.shop</a></span>
+          </div>
+          <div class="contact-line">
+            <span class="contact-line-label">Phone</span>
+            <span class="contact-line-value"><a href="tel:+447828735144">+44 7828 735144</a></span>
+          </div>
+          <div class="contact-line">
+            <span class="contact-line-label">Address</span>
+            <span class="contact-line-value">3 Dorchester Close, Wirral, CH49 7QB, United Kingdom</span>
+          </div>
+          <div class="contact-line">
+            <span class="contact-line-label">Hours</span>
+            <span class="contact-line-value">Monday–Friday, 9:00–17:30 GMT</span>
+          </div>
+          <div class="contact-line">
+            <span class="contact-line-label">Wholesale</span>
+            <span class="contact-line-value">Trade accounts &amp; private label enquiries welcome</span>
+          </div>
+        </div>
+
+        <div>
+          <form class="site-form" data-contact-form>
+            <div class="form-row">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-row">
+              <label for="company">Company (optional)</label>
+              <input type="text" id="company" name="company">
+            </div>
+            <div class="form-row">
+              <label for="inquiry">Enquiry type</label>
+              <select id="inquiry" name="inquiry">
+                <option>General question</option>
+                <option>Retail order</option>
+                <option>Wholesale account</option>
+                <option>Private label / OEM</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </form>
+          <div class="form-success" data-form-success>Thank you — your message has been received. Our team will reply within one business day.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">HAYV<span style="color:#EAE2D3;">O</span></a>
+        <p>Cosmetic skincare, wholesale distribution and private label manufacturing, formulated and shipped from the UK across Europe.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <a href="products.html">All products</a>
+        <a href="products.html">Cleansers &amp; serums</a>
+        <a href="contact.html">Wholesale enquiries</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About HAYVO</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="refund.html">Refund policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> HAYVO LIMITED. All rights reserved.</span>
+      <span class="batch-mark">3 Dorchester Close, Wirral, CH49 7QB, UK</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
